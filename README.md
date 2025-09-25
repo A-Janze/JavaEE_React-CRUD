@@ -1,2 +1,2 @@
-# JavaEE_React-CRUD
+# JavaEE-React-CRUD
 A simple CRUD app to learn Java-EE, React, Wuarkus and Postgres
